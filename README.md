@@ -1,8 +1,10 @@
 Bienvenue sur mon profil !
 🌸 Bonjour, moi c'est Khadidja !
-
-🎓 Étudiante en L1 Informatique
+---
+🎓 Étudiante en L1 Informatique.
+---
 💻 Passionnée par la programmation.J'aime apprendre, expérimenter et transformer mes idées en projets concrets.
+---
 ✨ Mon profil est un espace où je partage mon parcours d'apprentissage en informatique : des exercices réalisés à l'université, des pratiques de programmation et des découvertes à travers des tutoriels et différentes ressources en ligne.
 
 ---
