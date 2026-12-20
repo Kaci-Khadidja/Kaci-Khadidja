@@ -35,6 +35,7 @@
 ---
 
 🌸 Un mélange de projets personnels, d'expérimentations et de découvertes.
+
 Bon codage!
 
 <!--
