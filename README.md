@@ -19,10 +19,10 @@
 
 💻 Ce que j'apprends
 
-- ♡ Pascal
-- ♡ Python
-- ♡ C
-- ♡ Git & GitHub
+- Pascal
+- Python
+- C
+- Git & GitHub
 
 🎯 Mes objectifs
 
