@@ -2,7 +2,7 @@
 ---
 ## 🌸 Bonjour, moi c'est Khadidja.
 
-🎓 Étudiante en L1 Informatique.  
+🎓 Étudiante en L1 Informatique à l'université Mouloud Mammeri de Tizi Ouzou .  
 
 💻 Passionnée par la programmation.J'aime apprendre, expérimenter et transformer mes idées en projets concrets.
 
